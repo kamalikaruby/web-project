@@ -1,0 +1,219 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f9f9;
+    color: #333;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #087f8c;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ffdd57;
+}
+
+/* Home Section */
+.hero {
+    min-height: 400px;
+    background: linear-gradient(
+        rgba(0, 90, 100, 0.75),
+        rgba(0, 90, 100, 0.75)
+    ),
+    url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d")
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: #ffdd57;
+    color: #333;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: white;
+}
+
+/* About Section */
+.about {
+    padding: 55px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+h2 {
+    color: #087f8c;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Services Section */
+.services {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px 20px;
+    width: 230px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #087f8c;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+/* Health Tips Section */
+.tips {
+    padding: 55px 8%;
+    background-color: #e4f5f3;
+    text-align: center;
+}
+
+.tip-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.tip {
+    background-color: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 10px;
+}
+
+.tip h3 {
+    color: #087f8c;
+    margin-bottom: 12px;
+}
+
+/* Contact Section */
+.contact {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #075b64;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .service-container,
+    .tip-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card,
+    .tip {
+        width: 100%;
+        max-width: 350px;
+    }
+}
